@@ -1,0 +1,2054 @@
+S 40050e0,1 miss
+L 4085120,8 miss
+L 4085104,4 miss
+L 4085100,4 hit
+L 4005100,4 miss evication
+L 4005104,4 hit
+L 4005108,4 hit
+L 400510c,4 hit
+L 4005180,4 miss
+L 4005184,4 hit
+L 4005188,4 hit
+L 400518c,4 hit
+S 4045100,4 miss evication
+S 4045104,4 hit
+S 4045180,4 miss evication
+S 4045184,4 hit
+S 4045200,4 miss
+S 4045204,4 hit
+S 4045280,4 miss
+S 4045284,4 hit
+L 4005200,4 miss evication
+L 4005204,4 hit
+L 4005208,4 hit
+L 400520c,4 hit
+L 4005280,4 miss evication
+L 4005284,4 hit
+L 4005288,4 hit
+L 400528c,4 hit
+S 4045108,4 hit
+S 404510c,4 hit
+S 4045188,4 hit
+S 404518c,4 hit
+S 4045208,4 miss evication
+S 404520c,4 hit
+S 4045288,4 miss evication
+S 404528c,4 hit
+L 4005300,4 miss
+S 4045110,4 hit
+L 4005304,4 hit
+S 4045190,4 hit
+L 4005308,4 hit
+S 4045210,4 hit
+L 400530c,4 hit
+S 4045290,4 hit
+L 4005380,4 miss
+S 4045114,4 hit
+L 4005384,4 hit
+S 4045194,4 hit
+L 4005388,4 hit
+S 4045214,4 hit
+L 400538c,4 hit
+S 4045294,4 hit
+L 4005400,4 miss
+S 4045118,4 hit
+L 4005404,4 hit
+S 4045198,4 hit
+L 4005408,4 hit
+S 4045218,4 hit
+L 400540c,4 hit
+S 4045298,4 hit
+L 4005480,4 miss
+S 404511c,4 hit
+L 4005484,4 hit
+S 404519c,4 hit
+L 4005488,4 hit
+S 404521c,4 hit
+L 400548c,4 hit
+S 404529c,4 hit
+L 4005500,4 miss evication
+S 4045120,4 miss evication
+L 4005504,4 hit
+S 40451a0,4 miss
+L 4005508,4 hit
+S 4045220,4 miss
+L 400550c,4 hit
+S 40452a0,4 miss
+L 4005580,4 miss evication
+S 4045124,4 hit
+L 4005584,4 hit
+S 40451a4,4 hit
+L 4005588,4 hit
+S 4045224,4 hit
+L 400558c,4 hit
+S 40452a4,4 hit
+L 4005600,4 miss evication
+S 4045128,4 hit
+L 4005604,4 hit
+S 40451a8,4 hit
+L 4005608,4 hit
+S 4045228,4 hit
+L 400560c,4 hit
+S 40452a8,4 hit
+L 4005680,4 miss evication
+S 404512c,4 hit
+L 4005684,4 hit
+S 40451ac,4 hit
+L 4005688,4 hit
+S 404522c,4 hit
+L 400568c,4 hit
+S 40452ac,4 hit
+L 4005700,4 miss evication
+S 4045130,4 hit
+L 4005704,4 hit
+S 40451b0,4 hit
+L 4005708,4 hit
+S 4045230,4 hit
+L 400570c,4 hit
+S 40452b0,4 hit
+L 4005780,4 miss evication
+S 4045134,4 hit
+L 4005784,4 hit
+S 40451b4,4 hit
+L 4005788,4 hit
+S 4045234,4 hit
+L 400578c,4 hit
+S 40452b4,4 hit
+L 4005800,4 miss evication
+S 4045138,4 hit
+L 4005804,4 hit
+S 40451b8,4 hit
+L 4005808,4 hit
+S 4045238,4 hit
+L 400580c,4 hit
+S 40452b8,4 hit
+L 4005880,4 miss evication
+S 404513c,4 hit
+L 4005884,4 hit
+S 40451bc,4 hit
+L 4005888,4 hit
+S 404523c,4 hit
+L 400588c,4 hit
+S 40452bc,4 hit
+L 4005900,4 miss evication
+S 4045140,4 miss
+L 4005904,4 hit
+S 40451c0,4 miss
+L 4005908,4 hit
+S 4045240,4 miss
+L 400590c,4 hit
+S 40452c0,4 miss
+L 4005980,4 miss evication
+S 4045144,4 hit
+L 4005984,4 hit
+S 40451c4,4 hit
+L 4005988,4 hit
+S 4045244,4 hit
+L 400598c,4 hit
+S 40452c4,4 hit
+L 4005a00,4 miss evication
+S 4045148,4 hit
+L 4005a04,4 hit
+S 40451c8,4 hit
+L 4005a08,4 hit
+S 4045248,4 hit
+L 4005a0c,4 hit
+S 40452c8,4 hit
+L 4005a80,4 miss evication
+S 404514c,4 hit
+L 4005a84,4 hit
+S 40451cc,4 hit
+L 4005a88,4 hit
+S 404524c,4 hit
+L 4005a8c,4 hit
+S 40452cc,4 hit
+L 4005b00,4 miss evication
+S 4045150,4 hit
+L 4005b04,4 hit
+S 40451d0,4 hit
+L 4005b08,4 hit
+S 4045250,4 hit
+L 4005b0c,4 hit
+S 40452d0,4 hit
+L 4005b80,4 miss evication
+S 4045154,4 hit
+L 4005b84,4 hit
+S 40451d4,4 hit
+L 4005b88,4 hit
+S 4045254,4 hit
+L 4005b8c,4 hit
+S 40452d4,4 hit
+L 4005c00,4 miss evication
+S 4045158,4 hit
+L 4005c04,4 hit
+S 40451d8,4 hit
+L 4005c08,4 hit
+S 4045258,4 hit
+L 4005c0c,4 hit
+S 40452d8,4 hit
+L 4005c80,4 miss evication
+S 404515c,4 hit
+L 4005c84,4 hit
+S 40451dc,4 hit
+L 4005c88,4 hit
+S 404525c,4 hit
+L 4005c8c,4 hit
+S 40452dc,4 hit
+L 4005d00,4 miss evication
+S 4045160,4 miss
+L 4005d04,4 hit
+S 40451e0,4 miss
+L 4005d08,4 hit
+S 4045260,4 miss
+L 4005d0c,4 hit
+S 40452e0,4 miss
+L 4005d80,4 miss evication
+S 4045164,4 hit
+L 4005d84,4 hit
+S 40451e4,4 hit
+L 4005d88,4 hit
+S 4045264,4 hit
+L 4005d8c,4 hit
+S 40452e4,4 hit
+L 4005e00,4 miss evication
+S 4045168,4 hit
+L 4005e04,4 hit
+S 40451e8,4 hit
+L 4005e08,4 hit
+S 4045268,4 hit
+L 4005e0c,4 hit
+S 40452e8,4 hit
+L 4005e80,4 miss evication
+S 404516c,4 hit
+L 4005e84,4 hit
+S 40451ec,4 hit
+L 4005e88,4 hit
+S 404526c,4 hit
+L 4005e8c,4 hit
+S 40452ec,4 hit
+L 4005f00,4 miss evication
+S 4045170,4 hit
+L 4005f04,4 hit
+S 40451f0,4 hit
+L 4005f08,4 hit
+S 4045270,4 hit
+L 4005f0c,4 hit
+S 40452f0,4 hit
+L 4005f80,4 miss evication
+S 4045174,4 hit
+L 4005f84,4 hit
+S 40451f4,4 hit
+L 4005f88,4 hit
+S 4045274,4 hit
+L 4005f8c,4 hit
+S 40452f4,4 hit
+L 4006000,4 miss evication
+S 4045178,4 hit
+L 4006004,4 hit
+S 40451f8,4 hit
+L 4006008,4 hit
+S 4045278,4 hit
+L 400600c,4 hit
+S 40452f8,4 hit
+L 4006080,4 miss evication
+S 404517c,4 hit
+L 4006084,4 hit
+S 40451fc,4 hit
+L 4006088,4 hit
+S 404527c,4 hit
+L 400608c,4 hit
+S 40452fc,4 hit
+L 4005110,4 miss evication
+S 4045300,4 miss evication
+L 4005114,4 hit
+S 4045380,4 miss evication
+L 4005118,4 hit
+S 4045400,4 miss evication
+L 400511c,4 hit
+S 4045480,4 miss evication
+L 4005190,4 miss evication
+S 4045304,4 hit
+L 4005194,4 hit
+S 4045384,4 hit
+L 4005198,4 hit
+S 4045404,4 hit
+L 400519c,4 hit
+S 4045484,4 hit
+L 4005210,4 miss evication
+S 4045308,4 hit
+L 4005214,4 hit
+S 4045388,4 hit
+L 4005218,4 hit
+S 4045408,4 hit
+L 400521c,4 hit
+S 4045488,4 hit
+L 4005290,4 miss evication
+S 404530c,4 hit
+L 4005294,4 hit
+S 404538c,4 hit
+L 4005298,4 hit
+S 404540c,4 hit
+L 400529c,4 hit
+S 404548c,4 hit
+L 4005310,4 miss evication
+L 4005314,4 hit
+L 4005318,4 hit
+L 400531c,4 hit
+L 4005390,4 miss evication
+L 4005394,4 hit
+L 4005398,4 hit
+L 400539c,4 hit
+S 4045310,4 miss evication
+S 4045314,4 hit
+S 4045390,4 miss evication
+S 4045394,4 hit
+S 4045410,4 hit
+S 4045414,4 hit
+S 4045490,4 hit
+S 4045494,4 hit
+L 4005410,4 miss evication
+L 4005414,4 hit
+L 4005418,4 hit
+L 400541c,4 hit
+L 4005490,4 miss evication
+L 4005494,4 hit
+L 4005498,4 hit
+L 400549c,4 hit
+S 4045318,4 hit
+S 404531c,4 hit
+S 4045398,4 hit
+S 404539c,4 hit
+S 4045418,4 miss evication
+S 404541c,4 hit
+S 4045498,4 miss evication
+S 404549c,4 hit
+L 4005510,4 miss evication
+S 4045320,4 miss
+L 4005514,4 hit
+S 40453a0,4 miss
+L 4005518,4 hit
+S 4045420,4 miss
+L 400551c,4 hit
+S 40454a0,4 miss
+L 4005590,4 miss evication
+S 4045324,4 hit
+L 4005594,4 hit
+S 40453a4,4 hit
+L 4005598,4 hit
+S 4045424,4 hit
+L 400559c,4 hit
+S 40454a4,4 hit
+L 4005610,4 miss evication
+S 4045328,4 hit
+L 4005614,4 hit
+S 40453a8,4 hit
+L 4005618,4 hit
+S 4045428,4 hit
+L 400561c,4 hit
+S 40454a8,4 hit
+L 4005690,4 miss evication
+S 404532c,4 hit
+L 4005694,4 hit
+S 40453ac,4 hit
+L 4005698,4 hit
+S 404542c,4 hit
+L 400569c,4 hit
+S 40454ac,4 hit
+L 4005710,4 miss evication
+S 4045330,4 hit
+L 4005714,4 hit
+S 40453b0,4 hit
+L 4005718,4 hit
+S 4045430,4 hit
+L 400571c,4 hit
+S 40454b0,4 hit
+L 4005790,4 miss evication
+S 4045334,4 hit
+L 4005794,4 hit
+S 40453b4,4 hit
+L 4005798,4 hit
+S 4045434,4 hit
+L 400579c,4 hit
+S 40454b4,4 hit
+L 4005810,4 miss evication
+S 4045338,4 hit
+L 4005814,4 hit
+S 40453b8,4 hit
+L 4005818,4 hit
+S 4045438,4 hit
+L 400581c,4 hit
+S 40454b8,4 hit
+L 4005890,4 miss evication
+S 404533c,4 hit
+L 4005894,4 hit
+S 40453bc,4 hit
+L 4005898,4 hit
+S 404543c,4 hit
+L 400589c,4 hit
+S 40454bc,4 hit
+L 4005910,4 miss evication
+S 4045340,4 miss
+L 4005914,4 hit
+S 40453c0,4 miss
+L 4005918,4 hit
+S 4045440,4 miss
+L 400591c,4 hit
+S 40454c0,4 miss
+L 4005990,4 miss evication
+S 4045344,4 hit
+L 4005994,4 hit
+S 40453c4,4 hit
+L 4005998,4 hit
+S 4045444,4 hit
+L 400599c,4 hit
+S 40454c4,4 hit
+L 4005a10,4 miss evication
+S 4045348,4 hit
+L 4005a14,4 hit
+S 40453c8,4 hit
+L 4005a18,4 hit
+S 4045448,4 hit
+L 4005a1c,4 hit
+S 40454c8,4 hit
+L 4005a90,4 miss evication
+S 404534c,4 hit
+L 4005a94,4 hit
+S 40453cc,4 hit
+L 4005a98,4 hit
+S 404544c,4 hit
+L 4005a9c,4 hit
+S 40454cc,4 hit
+L 4005b10,4 miss evication
+S 4045350,4 hit
+L 4005b14,4 hit
+S 40453d0,4 hit
+L 4005b18,4 hit
+S 4045450,4 hit
+L 4005b1c,4 hit
+S 40454d0,4 hit
+L 4005b90,4 miss evication
+S 4045354,4 hit
+L 4005b94,4 hit
+S 40453d4,4 hit
+L 4005b98,4 hit
+S 4045454,4 hit
+L 4005b9c,4 hit
+S 40454d4,4 hit
+L 4005c10,4 miss evication
+S 4045358,4 hit
+L 4005c14,4 hit
+S 40453d8,4 hit
+L 4005c18,4 hit
+S 4045458,4 hit
+L 4005c1c,4 hit
+S 40454d8,4 hit
+L 4005c90,4 miss evication
+S 404535c,4 hit
+L 4005c94,4 hit
+S 40453dc,4 hit
+L 4005c98,4 hit
+S 404545c,4 hit
+L 4005c9c,4 hit
+S 40454dc,4 hit
+L 4005d10,4 miss evication
+S 4045360,4 miss
+L 4005d14,4 hit
+S 40453e0,4 miss
+L 4005d18,4 hit
+S 4045460,4 miss
+L 4005d1c,4 hit
+S 40454e0,4 miss evication
+L 4005d90,4 miss evication
+S 4045364,4 hit
+L 4005d94,4 hit
+S 40453e4,4 hit
+L 4005d98,4 hit
+S 4045464,4 hit
+L 4005d9c,4 hit
+S 40454e4,4 hit
+L 4005e10,4 miss evication
+S 4045368,4 hit
+L 4005e14,4 hit
+S 40453e8,4 hit
+L 4005e18,4 hit
+S 4045468,4 hit
+L 4005e1c,4 hit
+S 40454e8,4 hit
+L 4005e90,4 miss evication
+S 404536c,4 hit
+L 4005e94,4 hit
+S 40453ec,4 hit
+L 4005e98,4 hit
+S 404546c,4 hit
+L 4005e9c,4 hit
+S 40454ec,4 hit
+L 4005f10,4 miss evication
+S 4045370,4 hit
+L 4005f14,4 hit
+S 40453f0,4 hit
+L 4005f18,4 hit
+S 4045470,4 hit
+L 4005f1c,4 hit
+S 40454f0,4 hit
+L 4005f90,4 miss evication
+S 4045374,4 hit
+L 4005f94,4 hit
+S 40453f4,4 hit
+L 4005f98,4 hit
+S 4045474,4 hit
+L 4005f9c,4 hit
+S 40454f4,4 hit
+L 4006010,4 miss evication
+S 4045378,4 hit
+L 4006014,4 hit
+S 40453f8,4 hit
+L 4006018,4 hit
+S 4045478,4 hit
+L 400601c,4 hit
+S 40454f8,4 hit
+L 4006090,4 miss evication
+S 404537c,4 hit
+L 4006094,4 hit
+S 40453fc,4 hit
+L 4006098,4 hit
+S 404547c,4 hit
+L 400609c,4 hit
+S 40454fc,4 hit
+L 4005120,4 miss evication
+S 4045500,4 miss evication
+L 4005124,4 hit
+S 4045580,4 miss evication
+L 4005128,4 hit
+S 4045600,4 miss evication
+L 400512c,4 hit
+S 4045680,4 miss evication
+L 40051a0,4 miss evication
+S 4045504,4 hit
+L 40051a4,4 hit
+S 4045584,4 hit
+L 40051a8,4 hit
+S 4045604,4 hit
+L 40051ac,4 hit
+S 4045684,4 hit
+L 4005220,4 miss evication
+S 4045508,4 hit
+L 4005224,4 hit
+S 4045588,4 hit
+L 4005228,4 hit
+S 4045608,4 hit
+L 400522c,4 hit
+S 4045688,4 hit
+L 40052a0,4 miss evication
+S 404550c,4 hit
+L 40052a4,4 hit
+S 404558c,4 hit
+L 40052a8,4 hit
+S 404560c,4 hit
+L 40052ac,4 hit
+S 404568c,4 hit
+L 4005320,4 miss evication
+S 4045510,4 hit
+L 4005324,4 hit
+S 4045590,4 hit
+L 4005328,4 hit
+S 4045610,4 hit
+L 400532c,4 hit
+S 4045690,4 hit
+L 40053a0,4 miss evication
+S 4045514,4 hit
+L 40053a4,4 hit
+S 4045594,4 hit
+L 40053a8,4 hit
+S 4045614,4 hit
+L 40053ac,4 hit
+S 4045694,4 hit
+L 4005420,4 miss evication
+S 4045518,4 hit
+L 4005424,4 hit
+S 4045598,4 hit
+L 4005428,4 hit
+S 4045618,4 hit
+L 400542c,4 hit
+S 4045698,4 hit
+L 40054a0,4 miss evication
+S 404551c,4 hit
+L 40054a4,4 hit
+S 404559c,4 hit
+L 40054a8,4 hit
+S 404561c,4 hit
+L 40054ac,4 hit
+S 404569c,4 hit
+L 4005520,4 miss evication
+L 4005524,4 hit
+L 4005528,4 hit
+L 400552c,4 hit
+L 40055a0,4 miss evication
+L 40055a4,4 hit
+L 40055a8,4 hit
+L 40055ac,4 hit
+S 4045520,4 miss evication
+S 4045524,4 hit
+S 40455a0,4 miss evication
+S 40455a4,4 hit
+S 4045620,4 miss evication
+S 4045624,4 hit
+S 40456a0,4 miss evication
+S 40456a4,4 hit
+L 4005620,4 miss evication
+L 4005624,4 hit
+L 4005628,4 hit
+L 400562c,4 hit
+L 40056a0,4 miss evication
+L 40056a4,4 hit
+L 40056a8,4 hit
+L 40056ac,4 hit
+S 4045528,4 hit
+S 404552c,4 hit
+S 40455a8,4 hit
+S 40455ac,4 hit
+S 4045628,4 miss evication
+S 404562c,4 hit
+S 40456a8,4 miss evication
+S 40456ac,4 hit
+L 4005720,4 miss evication
+S 4045530,4 hit
+L 4005724,4 hit
+S 40455b0,4 hit
+L 4005728,4 hit
+S 4045630,4 hit
+L 400572c,4 hit
+S 40456b0,4 hit
+L 40057a0,4 miss evication
+S 4045534,4 hit
+L 40057a4,4 hit
+S 40455b4,4 hit
+L 40057a8,4 hit
+S 4045634,4 hit
+L 40057ac,4 hit
+S 40456b4,4 hit
+L 4005820,4 miss evication
+S 4045538,4 hit
+L 4005824,4 hit
+S 40455b8,4 hit
+L 4005828,4 hit
+S 4045638,4 hit
+L 400582c,4 hit
+S 40456b8,4 hit
+L 40058a0,4 miss evication
+S 404553c,4 hit
+L 40058a4,4 hit
+S 40455bc,4 hit
+L 40058a8,4 hit
+S 404563c,4 hit
+L 40058ac,4 hit
+S 40456bc,4 hit
+L 4005920,4 miss evication
+S 4045540,4 miss evication
+L 4005924,4 hit
+S 40455c0,4 miss evication
+L 4005928,4 hit
+S 4045640,4 miss evication
+L 400592c,4 hit
+S 40456c0,4 miss evication
+L 40059a0,4 miss evication
+S 4045544,4 hit
+L 40059a4,4 hit
+S 40455c4,4 hit
+L 40059a8,4 hit
+S 4045644,4 hit
+L 40059ac,4 hit
+S 40456c4,4 hit
+L 4005a20,4 miss evication
+S 4045548,4 hit
+L 4005a24,4 hit
+S 40455c8,4 hit
+L 4005a28,4 hit
+S 4045648,4 hit
+L 4005a2c,4 hit
+S 40456c8,4 hit
+L 4005aa0,4 miss evication
+S 404554c,4 hit
+L 4005aa4,4 hit
+S 40455cc,4 hit
+L 4005aa8,4 hit
+S 404564c,4 hit
+L 4005aac,4 hit
+S 40456cc,4 hit
+L 4005b20,4 miss evication
+S 4045550,4 hit
+L 4005b24,4 hit
+S 40455d0,4 hit
+L 4005b28,4 hit
+S 4045650,4 hit
+L 4005b2c,4 hit
+S 40456d0,4 hit
+L 4005ba0,4 miss evication
+S 4045554,4 hit
+L 4005ba4,4 hit
+S 40455d4,4 hit
+L 4005ba8,4 hit
+S 4045654,4 hit
+L 4005bac,4 hit
+S 40456d4,4 hit
+L 4005c20,4 miss evication
+S 4045558,4 hit
+L 4005c24,4 hit
+S 40455d8,4 hit
+L 4005c28,4 hit
+S 4045658,4 hit
+L 4005c2c,4 hit
+S 40456d8,4 hit
+L 4005ca0,4 miss evication
+S 404555c,4 hit
+L 4005ca4,4 hit
+S 40455dc,4 hit
+L 4005ca8,4 hit
+S 404565c,4 hit
+L 4005cac,4 hit
+S 40456dc,4 hit
+L 4005d20,4 miss evication
+S 4045560,4 miss evication
+L 4005d24,4 hit
+S 40455e0,4 miss evication
+L 4005d28,4 hit
+S 4045660,4 miss evication
+L 4005d2c,4 hit
+S 40456e0,4 miss evication
+L 4005da0,4 miss evication
+S 4045564,4 hit
+L 4005da4,4 hit
+S 40455e4,4 hit
+L 4005da8,4 hit
+S 4045664,4 hit
+L 4005dac,4 hit
+S 40456e4,4 hit
+L 4005e20,4 miss evication
+S 4045568,4 hit
+L 4005e24,4 hit
+S 40455e8,4 hit
+L 4005e28,4 hit
+S 4045668,4 hit
+L 4005e2c,4 hit
+S 40456e8,4 hit
+L 4005ea0,4 miss evication
+S 404556c,4 hit
+L 4005ea4,4 hit
+S 40455ec,4 hit
+L 4005ea8,4 hit
+S 404566c,4 hit
+L 4005eac,4 hit
+S 40456ec,4 hit
+L 4005f20,4 miss evication
+S 4045570,4 hit
+L 4005f24,4 hit
+S 40455f0,4 hit
+L 4005f28,4 hit
+S 4045670,4 hit
+L 4005f2c,4 hit
+S 40456f0,4 hit
+L 4005fa0,4 miss evication
+S 4045574,4 hit
+L 4005fa4,4 hit
+S 40455f4,4 hit
+L 4005fa8,4 hit
+S 4045674,4 hit
+L 4005fac,4 hit
+S 40456f4,4 hit
+L 4006020,4 miss evication
+S 4045578,4 hit
+L 4006024,4 hit
+S 40455f8,4 hit
+L 4006028,4 hit
+S 4045678,4 hit
+L 400602c,4 hit
+S 40456f8,4 hit
+L 40060a0,4 miss evication
+S 404557c,4 hit
+L 40060a4,4 hit
+S 40455fc,4 hit
+L 40060a8,4 hit
+S 404567c,4 hit
+L 40060ac,4 hit
+S 40456fc,4 hit
+L 4005130,4 miss evication
+S 4045700,4 miss evication
+L 4005134,4 hit
+S 4045780,4 miss evication
+L 4005138,4 hit
+S 4045800,4 miss evication
+L 400513c,4 hit
+S 4045880,4 miss evication
+L 40051b0,4 miss evication
+S 4045704,4 hit
+L 40051b4,4 hit
+S 4045784,4 hit
+L 40051b8,4 hit
+S 4045804,4 hit
+L 40051bc,4 hit
+S 4045884,4 hit
+L 4005230,4 miss evication
+S 4045708,4 hit
+L 4005234,4 hit
+S 4045788,4 hit
+L 4005238,4 hit
+S 4045808,4 hit
+L 400523c,4 hit
+S 4045888,4 hit
+L 40052b0,4 miss evication
+S 404570c,4 hit
+L 40052b4,4 hit
+S 404578c,4 hit
+L 40052b8,4 hit
+S 404580c,4 hit
+L 40052bc,4 hit
+S 404588c,4 hit
+L 4005330,4 miss evication
+S 4045710,4 hit
+L 4005334,4 hit
+S 4045790,4 hit
+L 4005338,4 hit
+S 4045810,4 hit
+L 400533c,4 hit
+S 4045890,4 hit
+L 40053b0,4 miss evication
+S 4045714,4 hit
+L 40053b4,4 hit
+S 4045794,4 hit
+L 40053b8,4 hit
+S 4045814,4 hit
+L 40053bc,4 hit
+S 4045894,4 hit
+L 4005430,4 miss evication
+S 4045718,4 hit
+L 4005434,4 hit
+S 4045798,4 hit
+L 4005438,4 hit
+S 4045818,4 hit
+L 400543c,4 hit
+S 4045898,4 hit
+L 40054b0,4 miss evication
+S 404571c,4 hit
+L 40054b4,4 hit
+S 404579c,4 hit
+L 40054b8,4 hit
+S 404581c,4 hit
+L 40054bc,4 hit
+S 404589c,4 hit
+L 4005530,4 miss evication
+S 4045720,4 miss evication
+L 4005534,4 hit
+S 40457a0,4 miss evication
+L 4005538,4 hit
+S 4045820,4 miss evication
+L 400553c,4 hit
+S 40458a0,4 miss evication
+L 40055b0,4 miss evication
+S 4045724,4 hit
+L 40055b4,4 hit
+S 40457a4,4 hit
+L 40055b8,4 hit
+S 4045824,4 hit
+L 40055bc,4 hit
+S 40458a4,4 hit
+L 4005630,4 miss evication
+S 4045728,4 hit
+L 4005634,4 hit
+S 40457a8,4 hit
+L 4005638,4 hit
+S 4045828,4 hit
+L 400563c,4 hit
+S 40458a8,4 hit
+L 40056b0,4 miss evication
+S 404572c,4 hit
+L 40056b4,4 hit
+S 40457ac,4 hit
+L 40056b8,4 hit
+S 404582c,4 hit
+L 40056bc,4 hit
+S 40458ac,4 hit
+L 4005730,4 miss evication
+L 4005734,4 hit
+L 4005738,4 hit
+L 400573c,4 hit
+L 40057b0,4 miss evication
+L 40057b4,4 hit
+L 40057b8,4 hit
+L 40057bc,4 hit
+S 4045730,4 miss evication
+S 4045734,4 hit
+S 40457b0,4 miss evication
+S 40457b4,4 hit
+S 4045830,4 hit
+S 4045834,4 hit
+S 40458b0,4 hit
+S 40458b4,4 hit
+L 4005830,4 miss evication
+L 4005834,4 hit
+L 4005838,4 hit
+L 400583c,4 hit
+L 40058b0,4 miss evication
+L 40058b4,4 hit
+L 40058b8,4 hit
+L 40058bc,4 hit
+S 4045738,4 hit
+S 404573c,4 hit
+S 40457b8,4 hit
+S 40457bc,4 hit
+S 4045838,4 miss evication
+S 404583c,4 hit
+S 40458b8,4 miss evication
+S 40458bc,4 hit
+L 4005930,4 miss evication
+S 4045740,4 miss evication
+L 4005934,4 hit
+S 40457c0,4 miss evication
+L 4005938,4 hit
+S 4045840,4 miss evication
+L 400593c,4 hit
+S 40458c0,4 miss evication
+L 40059b0,4 miss evication
+S 4045744,4 hit
+L 40059b4,4 hit
+S 40457c4,4 hit
+L 40059b8,4 hit
+S 4045844,4 hit
+L 40059bc,4 hit
+S 40458c4,4 hit
+L 4005a30,4 miss evication
+S 4045748,4 hit
+L 4005a34,4 hit
+S 40457c8,4 hit
+L 4005a38,4 hit
+S 4045848,4 hit
+L 4005a3c,4 hit
+S 40458c8,4 hit
+L 4005ab0,4 miss evication
+S 404574c,4 hit
+L 4005ab4,4 hit
+S 40457cc,4 hit
+L 4005ab8,4 hit
+S 404584c,4 hit
+L 4005abc,4 hit
+S 40458cc,4 hit
+L 4005b30,4 miss evication
+S 4045750,4 hit
+L 4005b34,4 hit
+S 40457d0,4 hit
+L 4005b38,4 hit
+S 4045850,4 hit
+L 4005b3c,4 hit
+S 40458d0,4 hit
+L 4005bb0,4 miss evication
+S 4045754,4 hit
+L 4005bb4,4 hit
+S 40457d4,4 hit
+L 4005bb8,4 hit
+S 4045854,4 hit
+L 4005bbc,4 hit
+S 40458d4,4 hit
+L 4005c30,4 miss evication
+S 4045758,4 hit
+L 4005c34,4 hit
+S 40457d8,4 hit
+L 4005c38,4 hit
+S 4045858,4 hit
+L 4005c3c,4 hit
+S 40458d8,4 hit
+L 4005cb0,4 miss evication
+S 404575c,4 hit
+L 4005cb4,4 hit
+S 40457dc,4 hit
+L 4005cb8,4 hit
+S 404585c,4 hit
+L 4005cbc,4 hit
+S 40458dc,4 hit
+L 4005d30,4 miss evication
+S 4045760,4 miss evication
+L 4005d34,4 hit
+S 40457e0,4 miss evication
+L 4005d38,4 hit
+S 4045860,4 miss evication
+L 4005d3c,4 hit
+S 40458e0,4 miss evication
+L 4005db0,4 miss evication
+S 4045764,4 hit
+L 4005db4,4 hit
+S 40457e4,4 hit
+L 4005db8,4 hit
+S 4045864,4 hit
+L 4005dbc,4 hit
+S 40458e4,4 hit
+L 4005e30,4 miss evication
+S 4045768,4 hit
+L 4005e34,4 hit
+S 40457e8,4 hit
+L 4005e38,4 hit
+S 4045868,4 hit
+L 4005e3c,4 hit
+S 40458e8,4 hit
+L 4005eb0,4 miss evication
+S 404576c,4 hit
+L 4005eb4,4 hit
+S 40457ec,4 hit
+L 4005eb8,4 hit
+S 404586c,4 hit
+L 4005ebc,4 hit
+S 40458ec,4 hit
+L 4005f30,4 miss evication
+S 4045770,4 hit
+L 4005f34,4 hit
+S 40457f0,4 hit
+L 4005f38,4 hit
+S 4045870,4 hit
+L 4005f3c,4 hit
+S 40458f0,4 hit
+L 4005fb0,4 miss evication
+S 4045774,4 hit
+L 4005fb4,4 hit
+S 40457f4,4 hit
+L 4005fb8,4 hit
+S 4045874,4 hit
+L 4005fbc,4 hit
+S 40458f4,4 hit
+L 4006030,4 miss evication
+S 4045778,4 hit
+L 4006034,4 hit
+S 40457f8,4 hit
+L 4006038,4 hit
+S 4045878,4 hit
+L 400603c,4 hit
+S 40458f8,4 hit
+L 40060b0,4 miss evication
+S 404577c,4 hit
+L 40060b4,4 hit
+S 40457fc,4 hit
+L 40060b8,4 hit
+S 404587c,4 hit
+L 40060bc,4 hit
+S 40458fc,4 hit
+L 4005140,4 miss evication
+S 4045900,4 miss evication
+L 4005144,4 hit
+S 4045980,4 miss evication
+L 4005148,4 hit
+S 4045a00,4 miss evication
+L 400514c,4 hit
+S 4045a80,4 miss evication
+L 40051c0,4 miss evication
+S 4045904,4 hit
+L 40051c4,4 hit
+S 4045984,4 hit
+L 40051c8,4 hit
+S 4045a04,4 hit
+L 40051cc,4 hit
+S 4045a84,4 hit
+L 4005240,4 miss evication
+S 4045908,4 hit
+L 4005244,4 hit
+S 4045988,4 hit
+L 4005248,4 hit
+S 4045a08,4 hit
+L 400524c,4 hit
+S 4045a88,4 hit
+L 40052c0,4 miss evication
+S 404590c,4 hit
+L 40052c4,4 hit
+S 404598c,4 hit
+L 40052c8,4 hit
+S 4045a0c,4 hit
+L 40052cc,4 hit
+S 4045a8c,4 hit
+L 4005340,4 miss evication
+S 4045910,4 hit
+L 4005344,4 hit
+S 4045990,4 hit
+L 4005348,4 hit
+S 4045a10,4 hit
+L 400534c,4 hit
+S 4045a90,4 hit
+L 40053c0,4 miss evication
+S 4045914,4 hit
+L 40053c4,4 hit
+S 4045994,4 hit
+L 40053c8,4 hit
+S 4045a14,4 hit
+L 40053cc,4 hit
+S 4045a94,4 hit
+L 4005440,4 miss evication
+S 4045918,4 hit
+L 4005444,4 hit
+S 4045998,4 hit
+L 4005448,4 hit
+S 4045a18,4 hit
+L 400544c,4 hit
+S 4045a98,4 hit
+L 40054c0,4 miss evication
+S 404591c,4 hit
+L 40054c4,4 hit
+S 404599c,4 hit
+L 40054c8,4 hit
+S 4045a1c,4 hit
+L 40054cc,4 hit
+S 4045a9c,4 hit
+L 4005540,4 miss evication
+S 4045920,4 miss evication
+L 4005544,4 hit
+S 40459a0,4 miss evication
+L 4005548,4 hit
+S 4045a20,4 miss evication
+L 400554c,4 hit
+S 4045aa0,4 miss evication
+L 40055c0,4 miss evication
+S 4045924,4 hit
+L 40055c4,4 hit
+S 40459a4,4 hit
+L 40055c8,4 hit
+S 4045a24,4 hit
+L 40055cc,4 hit
+S 4045aa4,4 hit
+L 4005640,4 miss evication
+S 4045928,4 hit
+L 4005644,4 hit
+S 40459a8,4 hit
+L 4005648,4 hit
+S 4045a28,4 hit
+L 400564c,4 hit
+S 4045aa8,4 hit
+L 40056c0,4 miss evication
+S 404592c,4 hit
+L 40056c4,4 hit
+S 40459ac,4 hit
+L 40056c8,4 hit
+S 4045a2c,4 hit
+L 40056cc,4 hit
+S 4045aac,4 hit
+L 4005740,4 miss evication
+S 4045930,4 hit
+L 4005744,4 hit
+S 40459b0,4 hit
+L 4005748,4 hit
+S 4045a30,4 hit
+L 400574c,4 hit
+S 4045ab0,4 hit
+L 40057c0,4 miss evication
+S 4045934,4 hit
+L 40057c4,4 hit
+S 40459b4,4 hit
+L 40057c8,4 hit
+S 4045a34,4 hit
+L 40057cc,4 hit
+S 4045ab4,4 hit
+L 4005840,4 miss evication
+S 4045938,4 hit
+L 4005844,4 hit
+S 40459b8,4 hit
+L 4005848,4 hit
+S 4045a38,4 hit
+L 400584c,4 hit
+S 4045ab8,4 hit
+L 40058c0,4 miss evication
+S 404593c,4 hit
+L 40058c4,4 hit
+S 40459bc,4 hit
+L 40058c8,4 hit
+S 4045a3c,4 hit
+L 40058cc,4 hit
+S 4045abc,4 hit
+L 4005940,4 miss evication
+L 4005944,4 hit
+L 4005948,4 hit
+L 400594c,4 hit
+L 40059c0,4 miss evication
+L 40059c4,4 hit
+L 40059c8,4 hit
+L 40059cc,4 hit
+S 4045940,4 miss evication
+S 4045944,4 hit
+S 40459c0,4 miss evication
+S 40459c4,4 hit
+S 4045a40,4 miss evication
+S 4045a44,4 hit
+S 4045ac0,4 miss evication
+S 4045ac4,4 hit
+L 4005a40,4 miss evication
+L 4005a44,4 hit
+L 4005a48,4 hit
+L 4005a4c,4 hit
+L 4005ac0,4 miss evication
+L 4005ac4,4 hit
+L 4005ac8,4 hit
+L 4005acc,4 hit
+S 4045948,4 hit
+S 404594c,4 hit
+S 40459c8,4 hit
+S 40459cc,4 hit
+S 4045a48,4 miss evication
+S 4045a4c,4 hit
+S 4045ac8,4 miss evication
+S 4045acc,4 hit
+L 4005b40,4 miss evication
+S 4045950,4 hit
+L 4005b44,4 hit
+S 40459d0,4 hit
+L 4005b48,4 hit
+S 4045a50,4 hit
+L 4005b4c,4 hit
+S 4045ad0,4 hit
+L 4005bc0,4 miss evication
+S 4045954,4 hit
+L 4005bc4,4 hit
+S 40459d4,4 hit
+L 4005bc8,4 hit
+S 4045a54,4 hit
+L 4005bcc,4 hit
+S 4045ad4,4 hit
+L 4005c40,4 miss evication
+S 4045958,4 hit
+L 4005c44,4 hit
+S 40459d8,4 hit
+L 4005c48,4 hit
+S 4045a58,4 hit
+L 4005c4c,4 hit
+S 4045ad8,4 hit
+L 4005cc0,4 miss evication
+S 404595c,4 hit
+L 4005cc4,4 hit
+S 40459dc,4 hit
+L 4005cc8,4 hit
+S 4045a5c,4 hit
+L 4005ccc,4 hit
+S 4045adc,4 hit
+L 4005d40,4 miss evication
+S 4045960,4 miss evication
+L 4005d44,4 hit
+S 40459e0,4 miss evication
+L 4005d48,4 hit
+S 4045a60,4 miss evication
+L 4005d4c,4 hit
+S 4045ae0,4 miss evication
+L 4005dc0,4 miss evication
+S 4045964,4 hit
+L 4005dc4,4 hit
+S 40459e4,4 hit
+L 4005dc8,4 hit
+S 4045a64,4 hit
+L 4005dcc,4 hit
+S 4045ae4,4 hit
+L 4005e40,4 miss evication
+S 4045968,4 hit
+L 4005e44,4 hit
+S 40459e8,4 hit
+L 4005e48,4 hit
+S 4045a68,4 hit
+L 4005e4c,4 hit
+S 4045ae8,4 hit
+L 4005ec0,4 miss evication
+S 404596c,4 hit
+L 4005ec4,4 hit
+S 40459ec,4 hit
+L 4005ec8,4 hit
+S 4045a6c,4 hit
+L 4005ecc,4 hit
+S 4045aec,4 hit
+L 4005f40,4 miss evication
+S 4045970,4 hit
+L 4005f44,4 hit
+S 40459f0,4 hit
+L 4005f48,4 hit
+S 4045a70,4 hit
+L 4005f4c,4 hit
+S 4045af0,4 hit
+L 4005fc0,4 miss evication
+S 4045974,4 hit
+L 4005fc4,4 hit
+S 40459f4,4 hit
+L 4005fc8,4 hit
+S 4045a74,4 hit
+L 4005fcc,4 hit
+S 4045af4,4 hit
+L 4006040,4 miss evication
+S 4045978,4 hit
+L 4006044,4 hit
+S 40459f8,4 hit
+L 4006048,4 hit
+S 4045a78,4 hit
+L 400604c,4 hit
+S 4045af8,4 hit
+L 40060c0,4 miss evication
+S 404597c,4 hit
+L 40060c4,4 hit
+S 40459fc,4 hit
+L 40060c8,4 hit
+S 4045a7c,4 hit
+L 40060cc,4 hit
+S 4045afc,4 hit
+L 4005150,4 miss evication
+S 4045b00,4 miss evication
+L 4005154,4 hit
+S 4045b80,4 miss evication
+L 4005158,4 hit
+S 4045c00,4 miss evication
+L 400515c,4 hit
+S 4045c80,4 miss evication
+L 40051d0,4 miss evication
+S 4045b04,4 hit
+L 40051d4,4 hit
+S 4045b84,4 hit
+L 40051d8,4 hit
+S 4045c04,4 hit
+L 40051dc,4 hit
+S 4045c84,4 hit
+L 4005250,4 miss evication
+S 4045b08,4 hit
+L 4005254,4 hit
+S 4045b88,4 hit
+L 4005258,4 hit
+S 4045c08,4 hit
+L 400525c,4 hit
+S 4045c88,4 hit
+L 40052d0,4 miss evication
+S 4045b0c,4 hit
+L 40052d4,4 hit
+S 4045b8c,4 hit
+L 40052d8,4 hit
+S 4045c0c,4 hit
+L 40052dc,4 hit
+S 4045c8c,4 hit
+L 4005350,4 miss evication
+S 4045b10,4 hit
+L 4005354,4 hit
+S 4045b90,4 hit
+L 4005358,4 hit
+S 4045c10,4 hit
+L 400535c,4 hit
+S 4045c90,4 hit
+L 40053d0,4 miss evication
+S 4045b14,4 hit
+L 40053d4,4 hit
+S 4045b94,4 hit
+L 40053d8,4 hit
+S 4045c14,4 hit
+L 40053dc,4 hit
+S 4045c94,4 hit
+L 4005450,4 miss evication
+S 4045b18,4 hit
+L 4005454,4 hit
+S 4045b98,4 hit
+L 4005458,4 hit
+S 4045c18,4 hit
+L 400545c,4 hit
+S 4045c98,4 hit
+L 40054d0,4 miss evication
+S 4045b1c,4 hit
+L 40054d4,4 hit
+S 4045b9c,4 hit
+L 40054d8,4 hit
+S 4045c1c,4 hit
+L 40054dc,4 hit
+S 4045c9c,4 hit
+L 4005550,4 miss evication
+S 4045b20,4 miss evication
+L 4005554,4 hit
+S 4045ba0,4 miss evication
+L 4005558,4 hit
+S 4045c20,4 miss evication
+L 400555c,4 hit
+S 4045ca0,4 miss evication
+L 40055d0,4 miss evication
+S 4045b24,4 hit
+L 40055d4,4 hit
+S 4045ba4,4 hit
+L 40055d8,4 hit
+S 4045c24,4 hit
+L 40055dc,4 hit
+S 4045ca4,4 hit
+L 4005650,4 miss evication
+S 4045b28,4 hit
+L 4005654,4 hit
+S 4045ba8,4 hit
+L 4005658,4 hit
+S 4045c28,4 hit
+L 400565c,4 hit
+S 4045ca8,4 hit
+L 40056d0,4 miss evication
+S 4045b2c,4 hit
+L 40056d4,4 hit
+S 4045bac,4 hit
+L 40056d8,4 hit
+S 4045c2c,4 hit
+L 40056dc,4 hit
+S 4045cac,4 hit
+L 4005750,4 miss evication
+S 4045b30,4 hit
+L 4005754,4 hit
+S 4045bb0,4 hit
+L 4005758,4 hit
+S 4045c30,4 hit
+L 400575c,4 hit
+S 4045cb0,4 hit
+L 40057d0,4 miss evication
+S 4045b34,4 hit
+L 40057d4,4 hit
+S 4045bb4,4 hit
+L 40057d8,4 hit
+S 4045c34,4 hit
+L 40057dc,4 hit
+S 4045cb4,4 hit
+L 4005850,4 miss evication
+S 4045b38,4 hit
+L 4005854,4 hit
+S 4045bb8,4 hit
+L 4005858,4 hit
+S 4045c38,4 hit
+L 400585c,4 hit
+S 4045cb8,4 hit
+L 40058d0,4 miss evication
+S 4045b3c,4 hit
+L 40058d4,4 hit
+S 4045bbc,4 hit
+L 40058d8,4 hit
+S 4045c3c,4 hit
+L 40058dc,4 hit
+S 4045cbc,4 hit
+L 4005950,4 miss evication
+S 4045b40,4 miss evication
+L 4005954,4 hit
+S 4045bc0,4 miss evication
+L 4005958,4 hit
+S 4045c40,4 miss evication
+L 400595c,4 hit
+S 4045cc0,4 miss evication
+L 40059d0,4 miss evication
+S 4045b44,4 hit
+L 40059d4,4 hit
+S 4045bc4,4 hit
+L 40059d8,4 hit
+S 4045c44,4 hit
+L 40059dc,4 hit
+S 4045cc4,4 hit
+L 4005a50,4 miss evication
+S 4045b48,4 hit
+L 4005a54,4 hit
+S 4045bc8,4 hit
+L 4005a58,4 hit
+S 4045c48,4 hit
+L 4005a5c,4 hit
+S 4045cc8,4 hit
+L 4005ad0,4 miss evication
+S 4045b4c,4 hit
+L 4005ad4,4 hit
+S 4045bcc,4 hit
+L 4005ad8,4 hit
+S 4045c4c,4 hit
+L 4005adc,4 hit
+S 4045ccc,4 hit
+L 4005b50,4 miss evication
+L 4005b54,4 hit
+L 4005b58,4 hit
+L 4005b5c,4 hit
+L 4005bd0,4 miss evication
+L 4005bd4,4 hit
+L 4005bd8,4 hit
+L 4005bdc,4 hit
+S 4045b50,4 miss evication
+S 4045b54,4 hit
+S 4045bd0,4 miss evication
+S 4045bd4,4 hit
+S 4045c50,4 hit
+S 4045c54,4 hit
+S 4045cd0,4 hit
+S 4045cd4,4 hit
+L 4005c50,4 miss evication
+L 4005c54,4 hit
+L 4005c58,4 hit
+L 4005c5c,4 hit
+L 4005cd0,4 miss evication
+L 4005cd4,4 hit
+L 4005cd8,4 hit
+L 4005cdc,4 hit
+S 4045b58,4 hit
+S 4045b5c,4 hit
+S 4045bd8,4 hit
+S 4045bdc,4 hit
+S 4045c58,4 miss evication
+S 4045c5c,4 hit
+S 4045cd8,4 miss evication
+S 4045cdc,4 hit
+L 4005d50,4 miss evication
+S 4045b60,4 miss evication
+L 4005d54,4 hit
+S 4045be0,4 miss evication
+L 4005d58,4 hit
+S 4045c60,4 miss evication
+L 4005d5c,4 hit
+S 4045ce0,4 miss evication
+L 4005dd0,4 miss evication
+S 4045b64,4 hit
+L 4005dd4,4 hit
+S 4045be4,4 hit
+L 4005dd8,4 hit
+S 4045c64,4 hit
+L 4005ddc,4 hit
+S 4045ce4,4 hit
+L 4005e50,4 miss evication
+S 4045b68,4 hit
+L 4005e54,4 hit
+S 4045be8,4 hit
+L 4005e58,4 hit
+S 4045c68,4 hit
+L 4005e5c,4 hit
+S 4045ce8,4 hit
+L 4005ed0,4 miss evication
+S 4045b6c,4 hit
+L 4005ed4,4 hit
+S 4045bec,4 hit
+L 4005ed8,4 hit
+S 4045c6c,4 hit
+L 4005edc,4 hit
+S 4045cec,4 hit
+L 4005f50,4 miss evication
+S 4045b70,4 hit
+L 4005f54,4 hit
+S 4045bf0,4 hit
+L 4005f58,4 hit
+S 4045c70,4 hit
+L 4005f5c,4 hit
+S 4045cf0,4 hit
+L 4005fd0,4 miss evication
+S 4045b74,4 hit
+L 4005fd4,4 hit
+S 4045bf4,4 hit
+L 4005fd8,4 hit
+S 4045c74,4 hit
+L 4005fdc,4 hit
+S 4045cf4,4 hit
+L 4006050,4 miss evication
+S 4045b78,4 hit
+L 4006054,4 hit
+S 4045bf8,4 hit
+L 4006058,4 hit
+S 4045c78,4 hit
+L 400605c,4 hit
+S 4045cf8,4 hit
+L 40060d0,4 miss evication
+S 4045b7c,4 hit
+L 40060d4,4 hit
+S 4045bfc,4 hit
+L 40060d8,4 hit
+S 4045c7c,4 hit
+L 40060dc,4 hit
+S 4045cfc,4 hit
+L 4005160,4 miss evication
+S 4045d00,4 miss evication
+L 4005164,4 hit
+S 4045d80,4 miss evication
+L 4005168,4 hit
+S 4045e00,4 miss evication
+L 400516c,4 hit
+S 4045e80,4 miss evication
+L 40051e0,4 miss evication
+S 4045d04,4 hit
+L 40051e4,4 hit
+S 4045d84,4 hit
+L 40051e8,4 hit
+S 4045e04,4 hit
+L 40051ec,4 hit
+S 4045e84,4 hit
+L 4005260,4 miss evication
+S 4045d08,4 hit
+L 4005264,4 hit
+S 4045d88,4 hit
+L 4005268,4 hit
+S 4045e08,4 hit
+L 400526c,4 hit
+S 4045e88,4 hit
+L 40052e0,4 miss evication
+S 4045d0c,4 hit
+L 40052e4,4 hit
+S 4045d8c,4 hit
+L 40052e8,4 hit
+S 4045e0c,4 hit
+L 40052ec,4 hit
+S 4045e8c,4 hit
+L 4005360,4 miss evication
+S 4045d10,4 hit
+L 4005364,4 hit
+S 4045d90,4 hit
+L 4005368,4 hit
+S 4045e10,4 hit
+L 400536c,4 hit
+S 4045e90,4 hit
+L 40053e0,4 miss evication
+S 4045d14,4 hit
+L 40053e4,4 hit
+S 4045d94,4 hit
+L 40053e8,4 hit
+S 4045e14,4 hit
+L 40053ec,4 hit
+S 4045e94,4 hit
+L 4005460,4 miss evication
+S 4045d18,4 hit
+L 4005464,4 hit
+S 4045d98,4 hit
+L 4005468,4 hit
+S 4045e18,4 hit
+L 400546c,4 hit
+S 4045e98,4 hit
+L 40054e0,4 miss evication
+S 4045d1c,4 hit
+L 40054e4,4 hit
+S 4045d9c,4 hit
+L 40054e8,4 hit
+S 4045e1c,4 hit
+L 40054ec,4 hit
+S 4045e9c,4 hit
+L 4005560,4 miss evication
+S 4045d20,4 miss evication
+L 4005564,4 hit
+S 4045da0,4 miss evication
+L 4005568,4 hit
+S 4045e20,4 miss evication
+L 400556c,4 hit
+S 4045ea0,4 miss evication
+L 40055e0,4 miss evication
+S 4045d24,4 hit
+L 40055e4,4 hit
+S 4045da4,4 hit
+L 40055e8,4 hit
+S 4045e24,4 hit
+L 40055ec,4 hit
+S 4045ea4,4 hit
+L 4005660,4 miss evication
+S 4045d28,4 hit
+L 4005664,4 hit
+S 4045da8,4 hit
+L 4005668,4 hit
+S 4045e28,4 hit
+L 400566c,4 hit
+S 4045ea8,4 hit
+L 40056e0,4 miss evication
+S 4045d2c,4 hit
+L 40056e4,4 hit
+S 4045dac,4 hit
+L 40056e8,4 hit
+S 4045e2c,4 hit
+L 40056ec,4 hit
+S 4045eac,4 hit
+L 4005760,4 miss evication
+S 4045d30,4 hit
+L 4005764,4 hit
+S 4045db0,4 hit
+L 4005768,4 hit
+S 4045e30,4 hit
+L 400576c,4 hit
+S 4045eb0,4 hit
+L 40057e0,4 miss evication
+S 4045d34,4 hit
+L 40057e4,4 hit
+S 4045db4,4 hit
+L 40057e8,4 hit
+S 4045e34,4 hit
+L 40057ec,4 hit
+S 4045eb4,4 hit
+L 4005860,4 miss evication
+S 4045d38,4 hit
+L 4005864,4 hit
+S 4045db8,4 hit
+L 4005868,4 hit
+S 4045e38,4 hit
+L 400586c,4 hit
+S 4045eb8,4 hit
+L 40058e0,4 miss evication
+S 4045d3c,4 hit
+L 40058e4,4 hit
+S 4045dbc,4 hit
+L 40058e8,4 hit
+S 4045e3c,4 hit
+L 40058ec,4 hit
+S 4045ebc,4 hit
+L 4005960,4 miss evication
+S 4045d40,4 miss evication
+L 4005964,4 hit
+S 4045dc0,4 miss evication
+L 4005968,4 hit
+S 4045e40,4 miss evication
+L 400596c,4 hit
+S 4045ec0,4 miss evication
+L 40059e0,4 miss evication
+S 4045d44,4 hit
+L 40059e4,4 hit
+S 4045dc4,4 hit
+L 40059e8,4 hit
+S 4045e44,4 hit
+L 40059ec,4 hit
+S 4045ec4,4 hit
+L 4005a60,4 miss evication
+S 4045d48,4 hit
+L 4005a64,4 hit
+S 4045dc8,4 hit
+L 4005a68,4 hit
+S 4045e48,4 hit
+L 4005a6c,4 hit
+S 4045ec8,4 hit
+L 4005ae0,4 miss evication
+S 4045d4c,4 hit
+L 4005ae4,4 hit
+S 4045dcc,4 hit
+L 4005ae8,4 hit
+S 4045e4c,4 hit
+L 4005aec,4 hit
+S 4045ecc,4 hit
+L 4005b60,4 miss evication
+S 4045d50,4 hit
+L 4005b64,4 hit
+S 4045dd0,4 hit
+L 4005b68,4 hit
+S 4045e50,4 hit
+L 4005b6c,4 hit
+S 4045ed0,4 hit
+L 4005be0,4 miss evication
+S 4045d54,4 hit
+L 4005be4,4 hit
+S 4045dd4,4 hit
+L 4005be8,4 hit
+S 4045e54,4 hit
+L 4005bec,4 hit
+S 4045ed4,4 hit
+L 4005c60,4 miss evication
+S 4045d58,4 hit
+L 4005c64,4 hit
+S 4045dd8,4 hit
+L 4005c68,4 hit
+S 4045e58,4 hit
+L 4005c6c,4 hit
+S 4045ed8,4 hit
+L 4005ce0,4 miss evication
+S 4045d5c,4 hit
+L 4005ce4,4 hit
+S 4045ddc,4 hit
+L 4005ce8,4 hit
+S 4045e5c,4 hit
+L 4005cec,4 hit
+S 4045edc,4 hit
+L 4005d60,4 miss evication
+L 4005d64,4 hit
+L 4005d68,4 hit
+L 4005d6c,4 hit
+L 4005de0,4 miss evication
+L 4005de4,4 hit
+L 4005de8,4 hit
+L 4005dec,4 hit
+S 4045d60,4 miss evication
+S 4045d64,4 hit
+S 4045de0,4 miss evication
+S 4045de4,4 hit
+S 4045e60,4 miss evication
+S 4045e64,4 hit
+S 4045ee0,4 miss evication
+S 4045ee4,4 hit
+L 4005e60,4 miss evication
+L 4005e64,4 hit
+L 4005e68,4 hit
+L 4005e6c,4 hit
+L 4005ee0,4 miss evication
+L 4005ee4,4 hit
+L 4005ee8,4 hit
+L 4005eec,4 hit
+S 4045d68,4 hit
+S 4045d6c,4 hit
+S 4045de8,4 hit
+S 4045dec,4 hit
+S 4045e68,4 miss evication
+S 4045e6c,4 hit
+S 4045ee8,4 miss evication
+S 4045eec,4 hit
+L 4005f60,4 miss evication
+S 4045d70,4 hit
+L 4005f64,4 hit
+S 4045df0,4 hit
+L 4005f68,4 hit
+S 4045e70,4 hit
+L 4005f6c,4 hit
+S 4045ef0,4 hit
+L 4005fe0,4 miss evication
+S 4045d74,4 hit
+L 4005fe4,4 hit
+S 4045df4,4 hit
+L 4005fe8,4 hit
+S 4045e74,4 hit
+L 4005fec,4 hit
+S 4045ef4,4 hit
+L 4006060,4 miss evication
+S 4045d78,4 hit
+L 4006064,4 hit
+S 4045df8,4 hit
+L 4006068,4 hit
+S 4045e78,4 hit
+L 400606c,4 hit
+S 4045ef8,4 hit
+L 40060e0,4 miss evication
+S 4045d7c,4 hit
+L 40060e4,4 hit
+S 4045dfc,4 hit
+L 40060e8,4 hit
+S 4045e7c,4 hit
+L 40060ec,4 hit
+S 4045efc,4 hit
+L 4005170,4 miss evication
+S 4045f00,4 miss evication
+L 4005174,4 hit
+S 4045f80,4 miss evication
+L 4005178,4 hit
+S 4046000,4 miss evication
+L 400517c,4 hit
+S 4046080,4 miss evication
+L 40051f0,4 miss evication
+S 4045f04,4 hit
+L 40051f4,4 hit
+S 4045f84,4 hit
+L 40051f8,4 hit
+S 4046004,4 hit
+L 40051fc,4 hit
+S 4046084,4 hit
+L 4005270,4 miss evication
+S 4045f08,4 hit
+L 4005274,4 hit
+S 4045f88,4 hit
+L 4005278,4 hit
+S 4046008,4 hit
+L 400527c,4 hit
+S 4046088,4 hit
+L 40052f0,4 miss evication
+S 4045f0c,4 hit
+L 40052f4,4 hit
+S 4045f8c,4 hit
+L 40052f8,4 hit
+S 404600c,4 hit
+L 40052fc,4 hit
+S 404608c,4 hit
+L 4005370,4 miss evication
+S 4045f10,4 hit
+L 4005374,4 hit
+S 4045f90,4 hit
+L 4005378,4 hit
+S 4046010,4 hit
+L 400537c,4 hit
+S 4046090,4 hit
+L 40053f0,4 miss evication
+S 4045f14,4 hit
+L 40053f4,4 hit
+S 4045f94,4 hit
+L 40053f8,4 hit
+S 4046014,4 hit
+L 40053fc,4 hit
+S 4046094,4 hit
+L 4005470,4 miss evication
+S 4045f18,4 hit
+L 4005474,4 hit
+S 4045f98,4 hit
+L 4005478,4 hit
+S 4046018,4 hit
+L 400547c,4 hit
+S 4046098,4 hit
+L 40054f0,4 miss evication
+S 4045f1c,4 hit
+L 40054f4,4 hit
+S 4045f9c,4 hit
+L 40054f8,4 hit
+S 404601c,4 hit
+L 40054fc,4 hit
+S 404609c,4 hit
+L 4005570,4 miss evication
+S 4045f20,4 miss evication
+L 4005574,4 hit
+S 4045fa0,4 miss evication
+L 4005578,4 hit
+S 4046020,4 miss evication
+L 400557c,4 hit
+S 40460a0,4 miss evication
+L 40055f0,4 miss evication
+S 4045f24,4 hit
+L 40055f4,4 hit
+S 4045fa4,4 hit
+L 40055f8,4 hit
+S 4046024,4 hit
+L 40055fc,4 hit
+S 40460a4,4 hit
+L 4005670,4 miss evication
+S 4045f28,4 hit
+L 4005674,4 hit
+S 4045fa8,4 hit
+L 4005678,4 hit
+S 4046028,4 hit
+L 400567c,4 hit
+S 40460a8,4 hit
+L 40056f0,4 miss evication
+S 4045f2c,4 hit
+L 40056f4,4 hit
+S 4045fac,4 hit
+L 40056f8,4 hit
+S 404602c,4 hit
+L 40056fc,4 hit
+S 40460ac,4 hit
+L 4005770,4 miss evication
+S 4045f30,4 hit
+L 4005774,4 hit
+S 4045fb0,4 hit
+L 4005778,4 hit
+S 4046030,4 hit
+L 400577c,4 hit
+S 40460b0,4 hit
+L 40057f0,4 miss evication
+S 4045f34,4 hit
+L 40057f4,4 hit
+S 4045fb4,4 hit
+L 40057f8,4 hit
+S 4046034,4 hit
+L 40057fc,4 hit
+S 40460b4,4 hit
+L 4005870,4 miss evication
+S 4045f38,4 hit
+L 4005874,4 hit
+S 4045fb8,4 hit
+L 4005878,4 hit
+S 4046038,4 hit
+L 400587c,4 hit
+S 40460b8,4 hit
+L 40058f0,4 miss evication
+S 4045f3c,4 hit
+L 40058f4,4 hit
+S 4045fbc,4 hit
+L 40058f8,4 hit
+S 404603c,4 hit
+L 40058fc,4 hit
+S 40460bc,4 hit
+L 4005970,4 miss evication
+S 4045f40,4 miss evication
+L 4005974,4 hit
+S 4045fc0,4 miss evication
+L 4005978,4 hit
+S 4046040,4 miss evication
+L 400597c,4 hit
+S 40460c0,4 miss evication
+L 40059f0,4 miss evication
+S 4045f44,4 hit
+L 40059f4,4 hit
+S 4045fc4,4 hit
+L 40059f8,4 hit
+S 4046044,4 hit
+L 40059fc,4 hit
+S 40460c4,4 hit
+L 4005a70,4 miss evication
+S 4045f48,4 hit
+L 4005a74,4 hit
+S 4045fc8,4 hit
+L 4005a78,4 hit
+S 4046048,4 hit
+L 4005a7c,4 hit
+S 40460c8,4 hit
+L 4005af0,4 miss evication
+S 4045f4c,4 hit
+L 4005af4,4 hit
+S 4045fcc,4 hit
+L 4005af8,4 hit
+S 404604c,4 hit
+L 4005afc,4 hit
+S 40460cc,4 hit
+L 4005b70,4 miss evication
+S 4045f50,4 hit
+L 4005b74,4 hit
+S 4045fd0,4 hit
+L 4005b78,4 hit
+S 4046050,4 hit
+L 4005b7c,4 hit
+S 40460d0,4 hit
+L 4005bf0,4 miss evication
+S 4045f54,4 hit
+L 4005bf4,4 hit
+S 4045fd4,4 hit
+L 4005bf8,4 hit
+S 4046054,4 hit
+L 4005bfc,4 hit
+S 40460d4,4 hit
+L 4005c70,4 miss evication
+S 4045f58,4 hit
+L 4005c74,4 hit
+S 4045fd8,4 hit
+L 4005c78,4 hit
+S 4046058,4 hit
+L 4005c7c,4 hit
+S 40460d8,4 hit
+L 4005cf0,4 miss evication
+S 4045f5c,4 hit
+L 4005cf4,4 hit
+S 4045fdc,4 hit
+L 4005cf8,4 hit
+S 404605c,4 hit
+L 4005cfc,4 hit
+S 40460dc,4 hit
+L 4005d70,4 miss evication
+S 4045f60,4 miss evication
+L 4005d74,4 hit
+S 4045fe0,4 miss evication
+L 4005d78,4 hit
+S 4046060,4 miss evication
+L 4005d7c,4 hit
+S 40460e0,4 miss evication
+L 4005df0,4 miss evication
+S 4045f64,4 hit
+L 4005df4,4 hit
+S 4045fe4,4 hit
+L 4005df8,4 hit
+S 4046064,4 hit
+L 4005dfc,4 hit
+S 40460e4,4 hit
+L 4005e70,4 miss evication
+S 4045f68,4 hit
+L 4005e74,4 hit
+S 4045fe8,4 hit
+L 4005e78,4 hit
+S 4046068,4 hit
+L 4005e7c,4 hit
+S 40460e8,4 hit
+L 4005ef0,4 miss evication
+S 4045f6c,4 hit
+L 4005ef4,4 hit
+S 4045fec,4 hit
+L 4005ef8,4 hit
+S 404606c,4 hit
+L 4005efc,4 hit
+S 40460ec,4 hit
+L 4005f70,4 miss evication
+L 4005f74,4 hit
+L 4005f78,4 hit
+L 4005f7c,4 hit
+L 4005ff0,4 miss evication
+L 4005ff4,4 hit
+L 4005ff8,4 hit
+L 4005ffc,4 hit
+S 4045f70,4 miss evication
+S 4045f74,4 hit
+S 4045ff0,4 miss evication
+S 4045ff4,4 hit
+S 4046070,4 hit
+S 4046074,4 hit
+S 40460f0,4 hit
+S 40460f4,4 hit
+L 4006070,4 miss evication
+L 4006074,4 hit
+L 4006078,4 hit
+L 400607c,4 hit
+L 40060f0,4 miss evication
+L 40060f4,4 hit
+L 40060f8,4 hit
+L 40060fc,4 hit
+S 4045f78,4 hit
+S 4045f7c,4 hit
+S 4045ff8,4 hit
+S 4045ffc,4 hit
+S 4046078,4 miss evication
+S 404607c,4 hit
+S 40460f8,4 miss evication
+S 40460fc,4 hit
+S 40050e1,1 miss evication
+hits:1641 misses:412 evictions:380

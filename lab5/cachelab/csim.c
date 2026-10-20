@@ -116,7 +116,7 @@ int main(int argc, char *argv[]) {
     //        associativity, block);
     // printf("trace file: %s\n", trace_filename);
 
-    if (!tracefile) {
+    if (!trace_filename) {
         fprintf(stderr, "%s: Missing required command line arguement.\n",
                 argv[0]);
         return 1;
